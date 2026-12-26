@@ -1,0 +1,30 @@
+{
+  "name": "app-reel",
+  "version": "1.0.0",
+  "description": "Short vertical films for an app, made with Remotion",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "@rive-app/canvas-advanced": "^2.61.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "music": "for f in intro weight menu starter; do node scripts/$f-music.mjs public/$f.wav || exit 1; done",
+    "check": "tsc",
+    "studio": "remotion studio"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "softsync",
+  "owner": {"name": "SoftSync"},
+  "plugins": [{"name": "app-reel", "source": "./", "description": "Short vertical films that show a feature of a mobile app, made in Remotion."}]
+}
